@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-08T06:59:00Z",
+  "generated_at": "2026-12-09T05:19:53Z",
   "items": [
+    {
+      "id": "7a03deb00891afed",
+      "org_id": "gunma",
+      "org_name": "群馬県",
+      "org_category": "prefecture",
+      "title": "【公募】令和8年度群馬県観光事業者向け観光DXピッチ開催業務に係る公募型プロポーザルの実施について",
+      "context": "2026年12月9日 【公募】令和8年度群馬県観光事業者向け観光DXピッチ開催業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.pref.gunma.jp/site/nyuusatsu/785732.html",
+      "source_page": "https://www.pref.gunma.jp/site/nyuusatsu/list135-773.html",
+      "matched_keywords": [
+        "DX",
+        "プロポーザル",
+        "公募",
+        "実施",
+        "開催"
+      ],
+      "deadline_date": "2026-12-18",
+      "deadline_raw": "令和8年12月18日",
+      "amount_raw": "1,650,000円",
+      "amount_display": "1,650,000円",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
     {
       "id": "85fc41bb03bd8ac2",
       "org_id": "niigata",
@@ -22,7 +45,7 @@
       "amount_raw": "13,800,000円",
       "amount_display": "13,800,000円",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "47290fd0ac2a594e",
@@ -42,7 +65,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "980ede2ec2ce7bc8",
@@ -128,7 +151,7 @@
       "amount_raw": "9,500,000円",
       "amount_display": "9,500,000円",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a24e1d3278fb28de",
@@ -151,7 +174,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "3118dbffe5a6b035",
@@ -261,7 +284,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "cf8f68f810b2895c",
@@ -325,7 +348,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "4af0081be6c694d0",
@@ -388,7 +411,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "dbfff4b576f09c05",
@@ -409,7 +432,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "b013261f0c90b16e",
@@ -432,7 +455,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "5669303779428d76",
@@ -512,7 +535,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "40cd3c43fb1702b9",
@@ -742,7 +765,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "851117093b11fecf",
@@ -978,7 +1001,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e9d1c5cbda4028f5",
@@ -1193,7 +1216,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "07883b5d3a9aa31e",
@@ -1403,7 +1426,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-09-18",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a9dbcabc8ca348fe",
@@ -1637,7 +1660,7 @@
       "amount_raw": "5,500,000円",
       "amount_display": "5,500,000円",
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "9b587d42b93b07af",
@@ -2091,7 +2114,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "270071dc74f5a1d0",
@@ -2264,7 +2287,7 @@
       "amount_raw": "3,575,000円",
       "amount_display": "3,575,000円",
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "c40c25e18f88b4b4",
@@ -2493,7 +2516,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-08-07",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "375de6e086b59b4c",
@@ -2597,7 +2620,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "cd59d0c4bd5d1a61",
@@ -2834,7 +2857,7 @@
       "amount_raw": "314,600円",
       "amount_display": "314,600円",
       "first_seen": "2026-07-31",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7165bd1c117c80f0",
@@ -3203,7 +3226,7 @@
       "amount_raw": "8,718,000円",
       "amount_display": "8,718,000円",
       "first_seen": "2026-07-23",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7055f3745e844de9",
@@ -3226,7 +3249,7 @@
       "amount_raw": "3,300,000円",
       "amount_display": "3,300,000円",
       "first_seen": "2026-07-23",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7b50a73e353085ee",
@@ -3247,7 +3270,7 @@
       "amount_raw": "20,000,000円",
       "amount_display": "20,000,000円",
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "4f696e316491e349",
@@ -3268,7 +3291,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "bb849e47b752e87c",
@@ -3288,7 +3311,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "5952ffcfd90b21a4",
@@ -3309,7 +3332,7 @@
       "amount_raw": "20,000,000円",
       "amount_display": "20,000,000円",
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "1c845d7434f54b2f",
@@ -3330,7 +3353,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "59be8192c5d4ca9a",
@@ -3351,7 +3374,7 @@
       "amount_raw": "14,086,000円",
       "amount_display": "14,086,000円",
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "3a94403084402cfe",
@@ -3393,7 +3416,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e523d898d8b0b4b1",
@@ -3477,7 +3500,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-05-08",
       "deadline_raw": "5月8日",
       "amount_raw": "2,500千円",
@@ -3566,7 +3589,7 @@
         "販売促進"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2025-05-08",
       "deadline_raw": "令和7年5月8日",
       "amount_raw": "1,500,000円",
@@ -3591,7 +3614,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "85194c5f600a4e4f",
@@ -3635,7 +3658,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "35c70e67600fa2c6",
@@ -3739,7 +3762,7 @@
         "公募"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-03-12",
       "deadline_raw": "令和8年3月12日",
       "amount_raw": "9,000,000円",
@@ -3760,7 +3783,7 @@
         "公募"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2025-02-17",
       "deadline_raw": "令和7年2月17日",
       "amount_raw": "9,000,000円",
@@ -3782,7 +3805,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -3805,7 +3828,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2024-05-21",
       "deadline_raw": "令和6年5月21日",
       "amount_raw": "688,471,000円",
@@ -3827,7 +3850,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -3850,7 +3873,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2023-06-20",
       "deadline_raw": "令和5年6月20日",
       "amount_raw": "34,000,000円",
@@ -3982,7 +4005,7 @@
         "販路開拓"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-06-29",
       "deadline_raw": "令和8年6月29日",
       "amount_raw": "1，500，000円",
@@ -4003,7 +4026,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4024,7 +4047,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4046,7 +4069,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-02-12",
       "deadline_raw": "令和８年２月１２日",
       "amount_raw": "２８，９９０，０００円",
@@ -4096,7 +4119,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "30606f11d807b595",
@@ -4118,7 +4141,7 @@
       "amount_raw": "３，３６１千円",
       "amount_display": "3,361,000円",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "09500640ae56e0af",
@@ -4162,7 +4185,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "47584bbe4fd8452e",
@@ -4183,7 +4206,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "efe1cb4379ae6b91",
@@ -4204,7 +4227,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "93cb8d4cd0746cfa",
@@ -4243,7 +4266,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4264,7 +4287,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": "752,000,000円",
@@ -4288,7 +4311,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-06-08",
       "deadline_raw": "6月8日",
       "amount_raw": "5,986,200円",
@@ -4309,7 +4332,7 @@
         "業務委託"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4333,7 +4356,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4357,7 +4380,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4380,7 +4403,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": "5,079,580円",
@@ -4449,7 +4472,7 @@
         "流通拡大"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4471,7 +4494,7 @@
         "産業展"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-05-12",
       "deadline_raw": "2026年5月12日",
       "amount_raw": "12,999,600円",
@@ -4493,7 +4516,7 @@
         "産業展"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4514,7 +4537,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-02-20",
       "deadline_raw": "令和8年2月20日",
       "amount_raw": "5,421,864円",
@@ -4535,7 +4558,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4556,7 +4579,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-02-20",
       "deadline_raw": "令和8年2月20日",
       "amount_raw": "5,421,864円",
@@ -4578,7 +4601,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2024-03-07",
       "deadline_raw": "2024年3月7日",
       "amount_raw": "27,183,387円",
@@ -4600,7 +4623,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4621,7 +4644,7 @@
         "展示"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-06-18",
       "deadline_raw": "6月18日",
       "amount_raw": null,
@@ -4643,7 +4666,7 @@
         "展示"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-05-11",
       "deadline_raw": "5月11日",
       "amount_raw": null,
@@ -4663,7 +4686,7 @@
         "販路開拓"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-03-30",
       "deadline_raw": "令和8年3月30日",
       "amount_raw": "9,188,000円",
@@ -4685,7 +4708,7 @@
         "実施"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2026-03-16",
       "deadline_raw": "3月16日",
       "amount_raw": null,
@@ -4706,7 +4729,7 @@
         "展示"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2025-08-22",
       "deadline_raw": "令和7年8月22日",
       "amount_raw": null,
@@ -4726,7 +4749,7 @@
         "展示"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": "2025-03-24",
       "deadline_raw": "令和7年3月24日",
       "amount_raw": "25,577千円",
@@ -4811,7 +4834,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "15423761735f3488",
@@ -4831,7 +4854,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a179af7a77783a1c",
@@ -4851,7 +4874,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "8ba1b705e769d3ec",
@@ -4867,7 +4890,7 @@
         "開催"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4890,7 +4913,7 @@
         "運営"
       ],
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "deadline_date": null,
       "deadline_raw": null,
       "amount_raw": null,
@@ -4957,7 +4980,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e08173a58dc165c7",
@@ -4979,7 +5002,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "9b6a5999129e6129",
@@ -5001,7 +5024,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7116faf0929fb3dc",
@@ -5023,7 +5046,7 @@
       "amount_raw": null,
       "amount_display": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "9657c6f21befbc39",
